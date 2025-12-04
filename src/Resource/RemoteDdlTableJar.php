@@ -8,7 +8,7 @@ use Flyokai\DataService\DataServer\ClientHandler\ClientContext;
 interface RemoteDdlTableJar
 {
     /**
-     * @param \Flyokai\ServiceData\TableName[] $tables
+     * @param \Flyokai\DataMate\TableName[] $tables
      */
     public function get(array $tables): DdlTableJar;
 
