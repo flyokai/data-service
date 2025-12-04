@@ -1,0 +1,23 @@
+{
+    "name": "flyokai/data-service",
+    "description": "Flyokai data service",
+    "require": {
+	    "flyokai/data-mate": "dev-dev@dev",
+        "flyokai/oauth-server": "dev-dev@dev",
+        "flyokai/service-data": "dev-dev@dev",
+        "wtsergo/amp-channel-dispatcher": "^1||dev-main"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "bootstrap.php",
+            "src/functions.php"
+        ],
+        "psr-4": {
+            "Flyokai\\DataService\\": "src/"
+        }
+    }
+}
