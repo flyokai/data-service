@@ -14,7 +14,7 @@ use Flyokai\DataService\DataServer\RequestHandler as MyRequestHandler;
 use Flyokai\DataService\DataServer\RouterBuilder\RouterBuilder;
 use Flyokai\DataService\DataServer\ServerBuilder\ServerBuilder;
 use Flyokai\DataService\DataServer\ServerRunner\Config as ServerRunnerConfig;
-use Flyokai\ServiceData\Request as ServiceRequest;
+use Flyokai\DataServiceMessage\Request as ServiceRequest;
 use Wtsergo\AmpChannelDispatcher\Request;
 use Wtsergo\AmpChannelDispatcher\RequestHandler;
 

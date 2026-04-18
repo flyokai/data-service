@@ -2,8 +2,8 @@
 
 namespace Flyokai\DataService\RequestHandler;
 
-use Flyokai\ServiceData\Request as ServiceRequest;
-use Flyokai\ServiceData\Response as ServiceResponse;
+use Flyokai\DataServiceMessage\Request as ServiceRequest;
+use Flyokai\DataServiceMessage\Response as ServiceResponse;
 use Wtsergo\AmpChannelDispatcher\Dispatcher;
 use Wtsergo\AmpChannelDispatcher\ErrorResponse;
 use Wtsergo\AmpChannelDispatcher\Request;
