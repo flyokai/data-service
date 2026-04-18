@@ -4,8 +4,8 @@ namespace Flyokai\DataService\Resource;
 
 use Flyokai\DataMate\Dto\DdlTableJar;
 use Flyokai\DataService\DataServer\ClientHandler\ClientContext;
-use Flyokai\ServiceData\ClientResponse;
-use Flyokai\ServiceData\ServiceRequest;
+use Flyokai\DataServiceMessage\ClientResponse;
+use Flyokai\DataServiceMessage\ServiceRequest;
 use Flyokai\AmpChannelDispatcher\ErrorResponse;
 use Flyokai\AmpChannelDispatcher\Helper\ResponseValidationTrait;
 

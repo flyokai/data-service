@@ -4,7 +4,7 @@
     "require": {
 	    "flyokai/data-mate": "dev-dev@dev",
         "flyokai/oauth-server": "dev-dev@dev",
-        "flyokai/service-data": "dev-dev@dev",
+        "flyokai/data-service-message": "dev-dev@dev",
         "flyokai/amp-channel-dispatcher": "^1||dev-main"
     },
     "minimum-stability": "dev",

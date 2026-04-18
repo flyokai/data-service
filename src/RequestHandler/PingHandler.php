@@ -2,7 +2,7 @@
 
 namespace Flyokai\DataService\RequestHandler;
 
-use Flyokai\ServiceData\Response\Pong as PongResponse;
+use Flyokai\DataServiceMessage\Response\Pong as PongResponse;
 use Flyokai\AmpChannelDispatcher\Request;
 use Flyokai\AmpChannelDispatcher\RequestHandler;
 use Flyokai\AmpChannelDispatcher\Response;
