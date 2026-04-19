@@ -8,8 +8,8 @@ use Amp\Http\Server\Driver\Client;
 
 interface ClientHandler
 {
-    public const DEFAULT_CONNECTION_TIMEOUT = 60;
-    public const DEFAULT_STREAM_TIMEOUT = 15;
+    public const DEFAULT_CONNECTION_TIMEOUT = 600;
+    public const DEFAULT_STREAM_TIMEOUT = 60;
 
     public function handleClient(
         Client         $client,
