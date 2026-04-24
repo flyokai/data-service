@@ -2,10 +2,10 @@
     "name": "flyokai/data-service",
     "description": "Flyokai data service",
     "require": {
-	    "flyokai/data-mate": "dev-dev@dev",
+        "flyokai/data-mate": "dev-dev@dev",
         "flyokai/oauth-server": "dev-dev@dev",
         "flyokai/data-service-message": "dev-dev@dev",
-        "flyokai/amp-channel-dispatcher": "^1||dev-main"
+        "flyokai/amp-channel-dispatcher": "dev-dev@dev"
     },
     "minimum-stability": "dev",
     "license": [
