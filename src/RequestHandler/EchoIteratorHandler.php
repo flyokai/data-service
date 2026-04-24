@@ -4,11 +4,11 @@ namespace Flyokai\DataService\RequestHandler;
 
 use Flyokai\DataServiceMessage\Request as ServiceRequest;
 use Flyokai\DataServiceMessage\Response as ServiceResponse;
-use Wtsergo\AmpChannelDispatcher\Dispatcher;
-use Wtsergo\AmpChannelDispatcher\ErrorResponse;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
-use Wtsergo\AmpChannelDispatcher\Response;
+use Flyokai\AmpChannelDispatcher\Dispatcher;
+use Flyokai\AmpChannelDispatcher\ErrorResponse;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Response;
 use function Amp\weakClosure;
 
 class EchoIteratorHandler implements RequestHandler

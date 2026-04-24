@@ -4,7 +4,7 @@ namespace Flyokai\DataService\DataServer\ServerRunner;
 
 use Flyokai\DataService\DataServer\DataServer;
 use Flyokai\DataService\DataServer\DataServerStatus;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 class ServerRunnerImpl implements ServerRunner
 {

@@ -6,8 +6,8 @@ use Flyokai\DataMate\Dto\DdlTableJar;
 use Flyokai\DataService\DataServer\ClientHandler\ClientContext;
 use Flyokai\DataServiceMessage\ClientResponse;
 use Flyokai\DataServiceMessage\ServiceRequest;
-use Wtsergo\AmpChannelDispatcher\ErrorResponse;
-use Wtsergo\AmpChannelDispatcher\Helper\ResponseValidationTrait;
+use Flyokai\AmpChannelDispatcher\ErrorResponse;
+use Flyokai\AmpChannelDispatcher\Helper\ResponseValidationTrait;
 
 class RemoteDdlTableJarImpl implements RemoteDdlTableJar
 {

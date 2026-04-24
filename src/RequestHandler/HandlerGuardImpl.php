@@ -3,9 +3,9 @@
 namespace Flyokai\DataService\RequestHandler;
 
 use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
-use Wtsergo\AmpChannelDispatcher\Response;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Response;
 use Flyokai\DataService\RequestDefender\RequestDefender;
 
 class HandlerGuardImpl implements HandlerGuard

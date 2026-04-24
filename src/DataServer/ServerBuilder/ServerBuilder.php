@@ -5,7 +5,7 @@ namespace Flyokai\DataService\DataServer\ServerBuilder;
 use Amp\Socket\BindContext;
 use Amp\Socket\SocketAddress;
 use Flyokai\DataService\DataServer\DataServer;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
 
 interface ServerBuilder
 {

@@ -2,8 +2,8 @@
 
 namespace Flyokai\DataService\DataServer\RouterBuilder;
 
-use Wtsergo\AmpChannelDispatcher\Middleware;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Middleware;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 interface RouterBuilder
 {

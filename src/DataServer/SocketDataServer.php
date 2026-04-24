@@ -15,8 +15,8 @@ use Revolt\EventLoop;
 use Flyokai\DataService\DataServer\ClientHandler\ClientHandler;
 use function Amp\async;
 use Amp\Future;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 class SocketDataServer implements DataServer
 {

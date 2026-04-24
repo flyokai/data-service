@@ -2,8 +2,8 @@
 
 namespace Flyokai\DataService\DataServer;
 
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 interface DataServer
 {

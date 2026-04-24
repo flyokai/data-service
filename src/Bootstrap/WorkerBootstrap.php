@@ -15,8 +15,8 @@ use Flyokai\DataService\DataServer\RouterBuilder\RouterBuilder;
 use Flyokai\DataService\DataServer\ServerBuilder\ServerBuilder;
 use Flyokai\DataService\DataServer\ServerRunner\Config as ServerRunnerConfig;
 use Flyokai\DataServiceMessage\Request as ServiceRequest;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 class WorkerBootstrap implements ModuleBootstrap, TypeWorker
 {

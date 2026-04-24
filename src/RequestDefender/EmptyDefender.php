@@ -3,8 +3,8 @@
 namespace Flyokai\DataService\RequestDefender;
 
 use Amp\Injector\Composition\Composition;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 class EmptyDefender implements RequestDefender
 {

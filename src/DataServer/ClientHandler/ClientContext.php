@@ -5,8 +5,8 @@ namespace Flyokai\DataService\DataServer\ClientHandler;
 use Amp\Future;
 use Amp\Http\Server\Driver\Client;
 use Amp\Pipeline\ConcurrentIterator;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\Dispatcher;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\Dispatcher;
 
 class ClientContext
 {

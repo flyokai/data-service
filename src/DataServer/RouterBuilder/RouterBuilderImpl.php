@@ -5,8 +5,8 @@ namespace Flyokai\DataService\DataServer\RouterBuilder;
 use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use Flyokai\DataService\DataServer\Router;
 use Flyokai\DataService\RequestHandler\HandlerGuard;
-use Wtsergo\AmpChannelDispatcher\Middleware;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Middleware;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 
 class RouterBuilderImpl implements RouterBuilder
 {

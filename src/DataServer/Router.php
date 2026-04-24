@@ -5,12 +5,12 @@ namespace Flyokai\DataService\DataServer;
 use MJS\TopSort\Implementations\ArraySort;
 use MJS\TopSort\TopSortInterface;
 use Psr\Log\LoggerInterface;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
-use Wtsergo\AmpChannelDispatcher\Middleware;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
-use Wtsergo\AmpChannelDispatcher\Response;
-use function Wtsergo\AmpChannelDispatcher\stackMiddleware;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\Middleware;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Response;
+use function Flyokai\AmpChannelDispatcher\stackMiddleware;
 
 class Router implements RequestHandler
 {

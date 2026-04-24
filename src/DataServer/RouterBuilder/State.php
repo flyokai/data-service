@@ -4,8 +4,8 @@ namespace Flyokai\DataService\DataServer\RouterBuilder;
 
 use Flyokai\DataService\DataServer\DataServer;
 use Psr\Log\LoggerInterface;
-use Wtsergo\AmpChannelDispatcher\DefaultErrorHandler;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\DefaultErrorHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
 
 class State
 {

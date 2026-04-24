@@ -3,10 +3,10 @@
 namespace Flyokai\DataService\DataServer\Middleware;
 
 use Flyokai\DataService\DataServer\ClientHandler\ClientContext as ClientHandlerContext;
-use Wtsergo\AmpChannelDispatcher\Middleware;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
-use Wtsergo\AmpChannelDispatcher\Response;
+use Flyokai\AmpChannelDispatcher\Middleware;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\Response;
 
 class ClientContext implements Middleware
 {

@@ -12,7 +12,7 @@ use Flyokai\DataService\DataServer\RouterBuilder\RouterBuilderImpl;
 use Flyokai\DataService\DataServer\ServerBuilder\ServerBuilderImpl;
 use Flyokai\DataService\DataServer\ServerRunner\Config as ServerRunnerConfig;
 use Flyokai\DataService\DataServer\ServerRunner\ServerRunnerImpl;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
 use function Amp\Injector\{object, singleton};
 use function Amp\Injector\{compositionItem};
 

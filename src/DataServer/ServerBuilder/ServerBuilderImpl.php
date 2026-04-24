@@ -4,8 +4,8 @@ namespace Flyokai\DataService\DataServer\ServerBuilder;
 
 use Amp\Injector\Meta\ParameterAttribute\FactoryParameter;
 use Flyokai\DataService\DataServer\DataServer;
-use Wtsergo\AmpChannelDispatcher\DefaultErrorHandler;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\DefaultErrorHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
 use Amp\Socket\BindContext;
 use Amp\Socket\SocketAddress;
 

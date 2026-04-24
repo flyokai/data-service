@@ -22,14 +22,14 @@ use Flyokai\OauthServer\ResourceServerProvider;
 use Flyokai\DataService\DataServer\Middleware\ClientContext as ClientContextMiddleware;
 use Flyokai\DataServiceMessage\Request as ServiceDataRequest;
 use Flyokai\DataServiceMessage\Response as ServiceDataResponse;
-use Wtsergo\AmpChannelDispatcher\DefaultDispatcherChannel;
-use Wtsergo\AmpChannelDispatcher\DefaultErrorHandler;
-use Wtsergo\AmpChannelDispatcher\ErrorHandler;
-use Wtsergo\AmpChannelDispatcher\FatalErrorResponse;
-use Wtsergo\AmpChannelDispatcher\Message;
-use Wtsergo\AmpChannelDispatcher\Request;
-use Wtsergo\AmpChannelDispatcher\RequestHandler;
-use function Wtsergo\AmpChannelDispatcher\stackMiddleware;
+use Flyokai\AmpChannelDispatcher\DefaultDispatcherChannel;
+use Flyokai\AmpChannelDispatcher\DefaultErrorHandler;
+use Flyokai\AmpChannelDispatcher\ErrorHandler;
+use Flyokai\AmpChannelDispatcher\FatalErrorResponse;
+use Flyokai\AmpChannelDispatcher\Message;
+use Flyokai\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\RequestHandler;
+use function Flyokai\AmpChannelDispatcher\stackMiddleware;
 
 class ClientHandlerImpl implements ClientHandler
 {
@@ -92,7 +92,7 @@ class ClientHandlerImpl implements ClientHandler
                 new ClientContextMiddleware($context)
             );
 
-            $dispatcher = new \Wtsergo\AmpChannelDispatcher\Dispatcher(
+            $dispatcher = new \Flyokai\AmpChannelDispatcher\Dispatcher(
                 channel: new DefaultDispatcherChannel($this->channel),
                 requestHandler: $requestHandler,
                 errorHandler: $this->errorHandler,

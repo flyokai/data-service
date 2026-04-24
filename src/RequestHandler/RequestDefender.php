@@ -2,7 +2,7 @@
 
 namespace Flyokai\DataService\RequestHandler;
 
-use Wtsergo\AmpChannelDispatcher\Request;
+use Flyokai\AmpChannelDispatcher\Request;
 
 interface RequestDefender
 {
