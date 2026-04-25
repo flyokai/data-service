@@ -68,7 +68,10 @@ class ServerBuilderImpl implements ServerBuilder
             }
         }
         if (empty($this->addressList)) {
-            throw InvalidStateException::fromParameter('addressList');
+            throw InvalidStateException::withHelp(
+                'addressList',
+                'No data-service listen address configured. Set "data_service.address" in storage/flyok.config.json (e.g. "0.0.0.0:9000"), or pass --data-service-address during install.'
+            );
         }
     }
 
