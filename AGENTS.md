@@ -1,5 +1,7 @@
 # flyokai/data-service
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 Socket-based async request-response service layer with channel dispatching, OAuth authentication, and middleware support.
 
 ## Key Abstractions
