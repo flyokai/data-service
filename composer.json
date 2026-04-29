@@ -2,7 +2,7 @@
     "name": "flyokai/data-service",
     "description": "Flyokai data service",
     "require": {
-        "flyokai/data-mate": "<1",
+        "flyokai/data-mate": "^1",
         "flyokai/oauth-server": "<1",
         "flyokai/data-service-message": "<1",
         "flyokai/amp-channel-dispatcher": "<1"
