@@ -44,7 +44,20 @@ class Router implements RequestHandler
             );
         }
         $requestHandler = $this->routes[$requestClassName];
-        return $requestHandler->handleRequest($request);
+        try {
+            return $requestHandler->handleRequest($request);
+        } finally {
+            // Mirror HandlerGuardImpl + Cluster\Channel\RootRequestHandler: force refcount-cycle
+            // collection so the LinkPool's PooledLink (held inside the repository's
+            // Adapter → Driver → Connection chain) gets destructed promptly. Without this,
+            // data-service handlers (e.g. ListOffersForProductHandler) accumulate links from
+            // their direct-DB queries until the per-worker LinkPool saturates and the next
+            // pull() hangs forever. Confirmed 2026-05-19 with chreq-trace: handler reaches
+            // SellerRepositoryImpl::get() which calls tableGateway->select() — that select()
+            // blocks in LinkPool::pull() with no further log line, downstream of 4 already-leaked
+            // links from the preceding offer/price/stock direct-DB queries in the handler.
+            \gc_collect_cycles();
+        }
     }
 
     public function addRoute(
