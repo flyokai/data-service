@@ -2,10 +2,13 @@
     "name": "flyokai/data-service",
     "description": "Flyokai data service",
     "require": {
-        "flyokai/data-mate": "dev-dev@dev",
-        "flyokai/oauth-server": "dev-dev@dev",
-        "flyokai/data-service-message": "dev-dev@dev",
-        "flyokai/amp-channel-dispatcher": "dev-dev@dev"
+        "flyokai/data-mate": "self.version",
+        "flyokai/oauth-server": "self.version",
+        "flyokai/data-service-message": "self.version",
+        "flyokai/amp-channel-dispatcher": "self.version",
+        "flyokai/application": "self.version",
+        "flyokai/generic": "self.version",
+        "flyokai/symfony-console": "self.version"
     },
     "minimum-stability": "dev",
     "license": [

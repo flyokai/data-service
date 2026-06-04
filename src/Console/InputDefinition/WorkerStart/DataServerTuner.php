@@ -2,7 +2,7 @@
 
 namespace Flyokai\DataService\Console\InputDefinition\WorkerStart;
 
-use Flyokai\Application\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
 use Flyokai\DataService\ConfigPath as MyConfigPath;
 use Flyokai\Generic\State;
 use Flyokai\Generic\Tuner;

@@ -8,7 +8,7 @@ use Amp\Injector\LifecycleException;
 use Amp\Injector\Provider\SingletonProvider;
 use Amp\Socket;
 use CuyZ\Valinor\Mapper\MappingError;
-use Flyokai\Application\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
 use Flyokai\Application\Application\ConfigPath;
 use Flyokai\Application\Bootstrap\BootstrapException;
 use Flyokai\Application\Console\Execution\SymfonyContext;

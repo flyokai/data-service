@@ -2,10 +2,10 @@
 
 namespace Flyokai\DataService\Setup\Install\Init;
 
-use Flyokai\Application\Application\Config as AppConfig;
-use Flyokai\Application\Application\Config\ConfigPile as AppConfigPile;
-use Flyokai\Application\Setup\AbstractStep;
-use Flyokai\Application\Setup\Context;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config\ConfigPile as AppConfigPile;
+use Flyokai\ApplicationCore\Setup\AbstractStep;
+use Flyokai\ApplicationCore\Setup\Context;
 use Flyokai\DataService\ConfigPath as MyConfigPath;
 use Flyokai\DataService\Console\InputDefinition\SetupInstall\DataServer as MyInputDefinition;
 
